@@ -248,10 +248,10 @@ If you use SubHunter and discover an exposed or sensitive subdomain belonging to
 
 ## Team HackBreak
 
-- Muhammad Danial bin Mohd Zaki: DNS brute force engine
-- Nurain Farzana binti Mohd Riduan: wildcard detection
-- Ainin Sofiya binti Zamri: risk analysis and CSV reporting
-- Amirah Zulaikha binti Abdul Hadi: CLI, ethics and integration
+- Dannyz (team leader): DNS brute force engine and wordlist handling
+- pinkyyynaaa: wildcard detection
+- eninn: risk analysis and CSV reporting
+- mmmiraw: CLI, ethics and integration
 
 ## License
 
